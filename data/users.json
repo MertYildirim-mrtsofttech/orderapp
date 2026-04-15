@@ -1,0 +1,43 @@
+[
+  {
+    "id": "1745835891028",
+    "email": "ali@gmail.com",
+    "first_name": "Ali",
+    "last_name": "Kaya",
+    "phone": "540",
+    "address": "İstanbul",
+    "password": "$2a$10$p2T2A/ginp4X4JDhbX3wEucij8SB30KSaLuwEF5BfW8.C.Jmn5ZEm"
+  },
+  {
+    "id": "1745836361280",
+    "email": "ahmet2@gmail.com",
+    "first_name": "A",
+    "last_name": "B",
+    "phone": "5",
+    "address": "İstanbul",
+    "createdAt": "2025-04-28T10:32:41.280Z",
+    "password": "$2a$10$g.UrDJbkJPq0l75CZYZhheiqBSVUIxnuRXwd3AnS13TnG4VUk9wj2",
+    "updatedAt": "2025-04-28T10:35:08.564Z"
+  },
+  {
+    "id": "1745837084971",
+    "email": "ali@gmail.com",
+    "first_name": "Ali",
+    "last_name": "Kaya",
+    "phone": "5403507080",
+    "address": "İstanbul/Başakşehir",
+    "createdAt": "2025-04-28T10:44:44.971Z",
+    "password": "$2a$10$r.yCj1JqIymJ6/ytwBUineYz2bY.QaFA4wGVjN5Wjv52HUa3RQZka",
+    "updatedAt": "2025-04-28T10:50:59.513Z"
+  },
+  {
+    "id": "1745837911251",
+    "email": "ali@orderapp.com",
+    "first_name": "Ali",
+    "last_name": "Yılmaz",
+    "phone": "5403507080",
+    "address": "İstanbul/Başakşehir",
+    "createdAt": "2025-04-28T10:58:31.251Z",
+    "updatedAt": "2025-04-28T11:07:24.711Z"
+  }
+]
